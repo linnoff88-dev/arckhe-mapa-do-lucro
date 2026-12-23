@@ -1,6 +1,6 @@
 # Mapa do Lucro
 
-[![Mapa do Lucro](guia/assets/banner.jpg)](https://inematds.github.io/mapa-do-lucro/guia/)
+[![Mapa do Lucro](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mapa-do-lucro/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ O Mapa do Lucro é um kit gratuito para quem vende serviço, fatura e não vê s
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/mapa-do-lucro/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-mapa-do-lucro/guia/**
 
 Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
@@ -19,11 +19,11 @@ Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 Abra o Claude Code ou o Codex e cole:
 
 ```
-Leia o repositório https://github.com/inematds/mapa-do-lucro (o README e o mapa.py). Me explique em linguagem simples o que ele calcula. Não instale nem mude nada antes do meu sim. Depois me pergunte, um por vez, os serviços que eu vendo e, de cada um, a receita, os custos pagos a outros e as horas, sempre do mesmo período. Se eu não souber as horas, me ajude a estimar e marque como estimativa. Monte o arquivo na minha pasta, rode o mapa e me explique o resultado. No fim, sugira duas trocas de horas para eu testar e diga o que precisaria ser verdade para cada uma funcionar. Não invente número meu.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-mapa-do-lucro (o README e o mapa.py). Me explique em linguagem simples o que ele calcula. Não instale nem mude nada antes do meu sim. Depois me pergunte, um por vez, os serviços que eu vendo e, de cada um, a receita, os custos pagos a outros e as horas, sempre do mesmo período. Se eu não souber as horas, me ajude a estimar e marque como estimativa. Monte o arquivo na minha pasta, rode o mapa e me explique o resultado. No fim, sugira duas trocas de horas para eu testar e diga o que precisaria ser verdade para cada uma funcionar. Não invente número meu.
 ```
 
-**Não tem o Claude Code nem o Codex?** Eles podem exigir assinatura. O [guia](https://inematds.github.io/mapa-do-lucro/guia/) tem uma ficha para comparar dois serviços na própria página, grátis e sem instalar nada.
-**Onde baixar?** Não há instalador. O repositório é https://github.com/inematds/mapa-do-lucro.
+**Não tem o Claude Code nem o Codex?** Eles podem exigir assinatura. O [guia](https://linnoff88-dev.github.io/arckhe-mapa-do-lucro/guia/) tem uma ficha para comparar dois serviços na própria página, grátis e sem instalar nada.
+**Onde baixar?** Não há instalador. O repositório é https://github.com/linnoff88-dev/arckhe-mapa-do-lucro.
 
 ---
 
@@ -32,7 +32,7 @@ Leia o repositório https://github.com/inematds/mapa-do-lucro (o README e o mapa
 Pré-requisito: **Python 3.8 ou mais novo**, só com a biblioteca padrão. Roda local, sem internet e sem IA.
 
 ```bash
-git clone https://github.com/inematds/mapa-do-lucro.git
+git clone https://github.com/linnoff88-dev/arckhe-mapa-do-lucro.git
 cd mapa-do-lucro
 python3 -m unittest discover -s tests
 ```
@@ -75,4 +75,4 @@ Saída 0: conta feita. Saída 2: arquivo ou opção com erro, com a explicação
 
 ## Licença
 
-MIT. Conteúdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
+MIT. Conteúdo aberto e gratuito do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-mapa-do-lucro).

@@ -1,6 +1,6 @@
 # Mapa do Lucro
 
-[![Mapa do Lucro](guia/assets/banner-en.jpg)](https://inematds.github.io/mapa-do-lucro/guia/en/)
+[![Mapa do Lucro](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mapa-do-lucro/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Mapa do Lucro is a free kit for anyone who sells services, brings in revenue, an
 
 ## 📖 User guide
 
-Read the full guide (overview and step-by-step instructions) at **https://inematds.github.io/mapa-do-lucro/guia/en/**
+Read the full guide (overview and step-by-step instructions) at **https://linnoff88-dev.github.io/arckhe-mapa-do-lucro/guia/en/**
 
 To build it from scratch, see [PLAYBOOK.en.md](PLAYBOOK.en.md).
 
@@ -19,11 +19,11 @@ To build it from scratch, see [PLAYBOOK.en.md](PLAYBOOK.en.md).
 Open Claude Code or Codex and paste the following.
 
 ```
-Read the repository at https://github.com/inematds/mapa-do-lucro (README.en.md and mapa.py). Explain in plain language what it calculates. Do not install or change anything until I say yes. Then ask me about the services I sell, one at a time. For each service, ask for the revenue, the costs I pay to others, and the hours I spend. Use the same time period for all of them. If I do not know the hours, help me estimate them and mark them as estimates. Create the file in my folder, run the program, and explain the results. At the end, suggest two ways I could shift hours between services and tell me what would need to be true for each one to work. Do not make up any of my numbers.
+Read the repository at https://github.com/linnoff88-dev/arckhe-mapa-do-lucro (README.en.md and mapa.py). Explain in plain language what it calculates. Do not install or change anything until I say yes. Then ask me about the services I sell, one at a time. For each service, ask for the revenue, the costs I pay to others, and the hours I spend. Use the same time period for all of them. If I do not know the hours, help me estimate them and mark them as estimates. Create the file in my folder, run the program, and explain the results. At the end, suggest two ways I could shift hours between services and tell me what would need to be true for each one to work. Do not make up any of my numbers.
 ```
 
-**Don’t have Claude Code or Codex?** They may require a subscription. The [guide](https://inematds.github.io/mapa-do-lucro/guia/en/) has a form you can use to compare two services right on the page, for free and without installing anything.
-**Where can you download it?** There is no installer. The repository is at https://github.com/inematds/mapa-do-lucro.
+**Don’t have Claude Code or Codex?** They may require a subscription. The [guide](https://linnoff88-dev.github.io/arckhe-mapa-do-lucro/guia/en/) has a form you can use to compare two services right on the page, for free and without installing anything.
+**Where can you download it?** There is no installer. The repository is at https://github.com/linnoff88-dev/arckhe-mapa-do-lucro.
 
 ---
 
@@ -32,7 +32,7 @@ Read the repository at https://github.com/inematds/mapa-do-lucro (README.en.md a
 You need **Python 3.8 or later** and its standard library. The program runs locally without internet access or AI.
 
 ```bash
-git clone https://github.com/inematds/mapa-do-lucro.git
+git clone https://github.com/linnoff88-dev/arckhe-mapa-do-lucro.git
 cd mapa-do-lucro
 python3 -m unittest discover -s tests
 ```
@@ -77,4 +77,4 @@ Exit code 0 means the calculation succeeded. Exit code 2 means there is a proble
 
 ## License
 
-MIT. Free and open content from [INEMA.CLUB](https://inema.club).
+MIT. Free and open content from [ARCKHÉ AI](https://arckhe).
